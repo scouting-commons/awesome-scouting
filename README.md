@@ -58,6 +58,7 @@ _Software for councils and districts supporting many units at once._
 
 - [GCC Chat](https://github.com/ASUCICREPO/scouting-america-gcc) - Bilingual English/Spanish AI chat assistant that answers volunteer and family questions from council documents, with an admin dashboard.
 - [BeAScout](https://github.com/iwolf81/beascout) - Audits unit listings on BeAScout.org against the council's unit registry, producing district quality reports and improvement emails for unit leaders.
+- [LodgeLink](https://github.com/cfrome77/LodgeLink) - Offline-ready web app for Order of the Arrow chapter event check-in that cleans up registration data and exports it for LodgeMaster import.
 
 ## Trip Planning
 
@@ -87,6 +88,7 @@ _Free reading on Scouting's history and methods._
 
 - [Aids to Scoutmastership](https://github.com/deekayen/aidstoscoutmastership) - Markdown edition of Baden-Powell's guide for Scoutmasters, built into HTML, EPUB, MOBI, and PDF.
 - [Baden-Powell on Project Gutenberg](https://www.gutenberg.org/ebooks/author/2144) - Free public-domain ebooks by Scouting's founder, including Scouting for Boys and Young Knights of the Empire.
+- [Daniel Carter Beard on Project Gutenberg](https://www.gutenberg.org/ebooks/author/8612) - Free public-domain ebooks by the Boy Scouts of America co-founder, including Shelters, Shacks and Shanties and The Book of Camp-Lore and Woodcraft.
 
 ## Contributing
 
