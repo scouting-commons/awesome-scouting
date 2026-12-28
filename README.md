@@ -59,6 +59,7 @@ _Software for councils and districts supporting many units at once._
 - [GCC Chat](https://github.com/ASUCICREPO/scouting-america-gcc) - Bilingual English/Spanish AI chat assistant that answers volunteer and family questions from council documents, with an admin dashboard.
 - [BeAScout](https://github.com/iwolf81/beascout) - Audits unit listings on BeAScout.org against the council's unit registry, producing district quality reports and improvement emails for unit leaders.
 - [LodgeLink](https://github.com/cfrome77/LodgeLink) - Offline-ready web app for Order of the Arrow chapter event check-in that cleans up registration data and exports it for LodgeMaster import.
+- [Roundtable Tools](https://github.com/ajmarroquin/scouting-america-roundtable-tools) - Web app for running district roundtables, with contact imports, RSVPs, QR check-in, email announcements, and unit attendance reports.
 
 ## Trip Planning
 
