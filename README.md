@@ -35,6 +35,7 @@ _API specs, integrations, and UI components for building your own Scouting softw
 - [scouting-api](https://github.com/scouting-commons/scouting-api) ⚜️ - Unofficial OpenAPI specification, hosted docs, and TypeScript client for the official Scouting America API.
 - [Scouting America MCP](https://github.com/awfrazer/scouting-america-mcp) - Model Context Protocol server exposing the official Scouting America API as read-only tools.
 - [Open Source Scouting Design System](https://github.com/OpenSourceScouting/design-system) - React and Tailwind component library themed to the Scouting America brand and its program sub-brands.
+- [Scouts CLI](https://github.com/natbros-git/scouts-cli) - Command-line tool for Scoutbook Plus that looks up rosters and advancement, records Cub Scout adventure requirements in bulk, and messages members.
 
 ## Unit Management
 
@@ -51,6 +52,7 @@ _Study aids and paperwork helpers for ranks, merit badges, and adventures._
 
 - [Merit Badge Workbook](https://github.com/marcb1387/merit-badge-workbook) - Desktop app and CLI that generates printable requirement checklists, note-taking workbooks, and blue cards for any merit badge.
 - [Scout Anki](https://github.com/dasevilla/scout-anki) - Builds Anki flashcard decks for learning merit badges and Cub Scout adventures by sight from their patch images.
+- [Fathom](https://github.com/iangopen/fathom) - Browser-based seamanship trainer for Sea Scouts, with drills and timed quizzes on navigation rules, lights, signals, flags, and compass bearings.
 
 ## Council Tools
 
