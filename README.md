@@ -1,10 +1,12 @@
 # Awesome Scouting [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+![Awesome Scouting, a Scouting Commons project](https://raw.githubusercontent.com/scouting-commons/.github/main/brand/banners/awesome-scouting.png)
+
 > Open-source software and free resources for Scouting America units and programs.
 
 Built by Scouts, leaders, and volunteers, for everyone in the movement: Cub Scouts, Scouts BSA, Venturing, and Sea Scouts. Every project here is community-made and free to use. Official Scouting America websites, apps, and publications are intentionally excluded.
 
-⚜️ marks projects maintained by [Scouting Commons](https://github.com/scouting-commons), the organization behind this list.
+⛺ marks projects maintained by [Scouting Commons](https://github.com/scouting-commons), the organization behind this list.
 
 _Have something to add? [Contribute](#contributing). Do a Good Turn Daily._
 
@@ -24,7 +26,7 @@ _Have something to add? [Contribute](#contributing). Do a Good Turn Daily._
 
 _Structured, machine-readable Scouting data you can build on._
 
-- [Scouting411](https://github.com/scouting-commons/scouting411) ⚜️ - Aggregator of national Scouting America news and resources.
+- [Scouting411](https://github.com/scouting-commons/scouting411) ⛺ - Aggregator of national Scouting America news and resources.
 - [Open Scout API](https://github.com/sethmay/open-scout-api) - Unofficial API serving versioned JSON reference data for councils, camps, merit badges, ranks, and awards, with sources for each fact.
 - [Scout Requirements Archive](https://github.com/dasevilla/scout-archive) - Machine-readable archive of merit badge and Cub Scout adventure requirements, with history tracked in Git.
 
@@ -32,7 +34,7 @@ _Structured, machine-readable Scouting data you can build on._
 
 _API specs, integrations, and UI components for building your own Scouting software._
 
-- [scouting-api](https://github.com/scouting-commons/scouting-api) ⚜️ - Unofficial OpenAPI specification, hosted docs, and TypeScript client for the official Scouting America API.
+- [scouting-api](https://github.com/scouting-commons/scouting-api) ⛺ - Unofficial OpenAPI specification, hosted docs, and TypeScript client for the official Scouting America API.
 - [Scouting America MCP](https://github.com/awfrazer/scouting-america-mcp) - Model Context Protocol server exposing the official Scouting America API as read-only tools.
 - [Open Source Scouting Design System](https://github.com/OpenSourceScouting/design-system) - React and Tailwind component library themed to the Scouting America brand and its program sub-brands.
 - [Scouts CLI](https://github.com/natbros-git/scouts-cli) - Command-line tool for Scoutbook Plus that looks up rosters and advancement, records Cub Scout adventure requirements in bulk, and messages members.
