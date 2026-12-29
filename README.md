@@ -8,7 +8,7 @@ Built by Scouts, leaders, and volunteers, for everyone in the movement: Cub Scou
 
 ⛺ marks projects maintained by [Scouting Commons](https://github.com/scouting-commons), the organization behind this list.
 
-_Have something to add? [Contribute](#contributing). Do a Good Turn Daily._
+_Have something to add? [Contribute](#contributing)._
 
 ## Contents
 
